@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T04:11:20.446931",
+  "generatedAt": "2026-11-30T07:03:43.967830",
   "industryCount": 145,
-  "dailyCount": 166,
+  "dailyCount": 167,
   "deepCount": 4,
   "industry": [
     {
@@ -1208,6 +1208,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.11.30",
+      "summary": "> 報價基準說明：本報告為 2026-11-30 開盤前版本，個股價格一律採用最新可得的 2026-11-27 收盤價，不與 11/30 盤中價格混用",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-11-30.md",
+      "relative": "2026-11-30.md",
+      "date": "2026-11-30",
+      "kind": "daily",
+      "href": "/daily/20261130/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-11-30.html"
+      ]
+    },
     {
       "title": "2026.11.27",
       "summary": "報價基準日：2026-11-26（週四）收盤；指數、個股、0050 淨值皆為該日資料，新聞素材取自近三日公開訊息",
@@ -2493,19 +2506,6 @@
       "href": "/daily/20260709/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-09.html"
-      ]
-    },
-    {
-      "title": "2026.07.08",
-      "summary": "AI基礎建設進入大規模交付階段：鴻海第二季營收達2.513兆元，季增18.02%、年增39.83%，AI伺服器與GB200供應鏈拉貨力道强劲，反映AI基礎建設正從題材邁向實質交...",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-08.md",
-      "relative": "2026-07-08.md",
-      "date": "2026-07-08",
-      "kind": "daily",
-      "href": "/daily/20260708/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-08.html"
       ]
     }
   ],
