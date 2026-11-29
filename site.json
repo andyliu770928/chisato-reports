@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-11-29T04:12:55.715003",
-  "industryCount": 144,
+  "generatedAt": "2026-11-30T04:09:08.522405",
+  "industryCount": 145,
   "dailyCount": 166,
   "deepCount": 4,
   "industry": [
+    {
+      "title": "被動元件",
+      "summary": "2026 年 11 月是被動元件產業的「基本面加速、股價重定價」撕裂期——村田 10/30 公布 1 兆日圓 MLCC 擴產、太陽誘電 11/5 第二次上修財測、台廠 Q3 毛利率全面跳升（國巨 41%、華新科 27.84%、禾伸堂 29.76%），但同一時間 800V HVDC 架構延後、輝達執行長易主、投信連 18 日賣超，導致族群自 10/16 起市值蒸發 7,297 億元、國巨自 7 月高點 −69.8%，跌幅遠超大盤（0050 −15.23%）。現階段的正確問題不是「基本面好不好」，而是「誰能率先消化估值、誰的兌現度最高」。",
+      "rating": "中性偏正向（基本面兌現，但估值重定價尚未結束）",
+      "source": "/Users/aliu/MEGA/openclaw/reports/industry/被動元件/20261130/report.md",
+      "relative": "被動元件/20261130/report.md",
+      "group": "被動元件",
+      "date": "2026-11-30",
+      "kind": "industry",
+      "href": "/industry/被動元件/20261130/report.html",
+      "legacy_hrefs": []
+    },
     {
       "title": "太空衛星科技",
       "summary": "FCC 首度核准 SpaceX「Starmind」百萬顆太空 AI 資料中心，把低軌衛星從「連網基建」推升為「算力基建」，長期打開單顆零組件價值的天花板；但 100 萬顆的部署義務最晚落在 2033 年，台廠真正能兌現的是 2027 年的 V3 換代與 D2C 衛星，而非此刻。短線族群已在 11/26 全面漲停、資金面卻僅微幅抗跌，評等由前一版「正向」下修至「中性偏正向」。",
@@ -1192,18 +1204,6 @@
       "date": "2026-05-14",
       "kind": "industry",
       "href": "/industry/被動元件/20260514/report.html",
-      "legacy_hrefs": []
-    },
-    {
-      "title": "元宇宙",
-      "summary": "元宇宙長線結構性成長方向確立，硬體滲透率仍處於爆發前期，台灣半導體與光學供應鏈在全球關鍵元件具有寡占優勢，短期評價修正後提供中長線布局時點。",
-      "rating": "正向",
-      "source": "/Users/aliu/MEGA/openclaw/reports/industry/元宇宙/20260513/report.md",
-      "relative": "元宇宙/20260513/report.md",
-      "group": "元宇宙",
-      "date": "2026-05-13",
-      "kind": "industry",
-      "href": "/industry/元宇宙/20260513/report.html",
       "legacy_hrefs": []
     }
   ],
