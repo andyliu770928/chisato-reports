@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-01T07:05:56.332335",
-  "industryCount": 146,
+  "generatedAt": "2026-12-02T04:12:45.364225",
+  "industryCount": 147,
   "dailyCount": 168,
   "deepCount": 4,
   "industry": [
+    {
+      "title": "印刷電路板（PCB）",
+      "summary": "2026 年 11 月是台股 PCB 產業的「黑色 11 月 + 暴力反彈」——黃仁勳 11/13 請辭輝達執行長，11/19–11/20 族群遭無差別殺盤（台股 11/20 大跌 2,393.6 點、−6.23%，史上第 3 大收盤跌點），族群自 30 日高點市值蒸發 3.96 兆元；但 11/23 輝達董事會全票通過黃仁勳回任，11/24 台股跳空大漲 3,296 點創史上最大單日漲點，PCB 族群全面漲停。本報告的核心判斷是：這不是基本面轉弱，而是供應鏈「規格升級路線圖斷鏈」疑慮被解除後的風險折價收回——Q3 毛利率改善幅度（聯茂 +20.6pp、南電 +19.7pp、欣興 +15.5pp、景碩 +15.0pp）與 10 月營收（台光電 +203.1%、騰輝 +224.3%、台燿 +127.0%）並未改變，而美系外資在 11/20 殺盤當天就已「一邊下調估值、一邊上調獲利預估」。",
+      "rating": "正向（短線中性偏多）",
+      "source": "/Users/aliu/MEGA/openclaw/reports/industry/印刷電路板/20261202/report.md",
+      "relative": "印刷電路板/20261202/report.md",
+      "group": "印刷電路板",
+      "date": "2026-12-02",
+      "kind": "industry",
+      "href": "/industry/印刷電路板/20261202/report.html",
+      "legacy_hrefs": []
+    },
     {
       "title": "太陽能產業",
       "summary": "台灣太陽光電正從「政策目標驅動」轉為「海外非紅供應鏈驅動」——國內裝機已連續滑落至 2026 年前 9 月僅新增 792MW、回到 8 年前水準，但中美晶與聯合再生德州 1GW 模組廠拍板、美國非紅供應鏈約 35GW 的缺口、以及 SpaceX 太空 AI 題材，把成長引擎從國內案場搬到海外；同時 2027 年度躉購費率草案全面持平、台灣需求端半導體綠電缺口擴大至 2035 年 880 億度，形成「政策不再更壞、需求真實外溢」的結構；族群內部分化加劇，具海外實體產能與非紅資格者（碩禾、中美晶）獲利已反轉，台廠本業獲利結構改善（雲豹本業營業利益年增 79%），但歸屬母公司仍因轉投資評價虧損；投資上宜「選有海外產能實體、選本業損益」，不選題材。",
@@ -1191,20 +1203,6 @@
       "kind": "industry",
       "href": "/industry/資通訊安全/20260515/report.html",
       "legacy_hrefs": []
-    },
-    {
-      "title": "被動元件產業研究筆記",
-      "summary": "整理日期：2026-05-14",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/industry/state/daily-report-research-notes.md",
-      "relative": "state/daily-report-research-notes.md",
-      "group": "state",
-      "date": "2026-05-14",
-      "kind": "industry",
-      "href": "/industry/state/20260514/report.html",
-      "legacy_hrefs": [
-        "/industry/state/daily-report-research-notes.html"
-      ]
     }
   ],
   "daily": [
