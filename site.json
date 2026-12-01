@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T04:14:30.016439",
+  "generatedAt": "2026-12-02T07:02:51.168210",
   "industryCount": 147,
-  "dailyCount": 168,
+  "dailyCount": 169,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.02",
+      "summary": "AI 供應鏈仍是資金主線，但美股科技股多空訊號並存。 新聞主軸認為外資並未全面撤出台灣，半導體、伺服器、電源與散熱族群持續獲得關注；操作上仍應搭配台股開盤量價確認，避免只追题材...",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-02.md",
+      "relative": "2026-12-02.md",
+      "date": "2026-12-02",
+      "kind": "daily",
+      "href": "/daily/20261202/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-02.html"
+      ]
+    },
     {
       "title": "2026.12.01",
       "summary": "以 2026-11-30 最新可得報價為基準（台積電 2,280 元、元大台灣50為 96.9 元），前一交易日台股強勢反彈且外資終結連續十日賣超，短線風險偏好明顯回溫，但 1...",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260713/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-13.html"
-      ]
-    },
-    {
-      "title": "2026.07.10",
-      "summary": "AI 基礎建設進入交付高峰期：鴻海第二季營收達 2.513 兆元，季增 18.02%、年增 39.83%，反映 AI 伺服器供應鏈已從拉貨期邁入實質交付階段，實體營收開始兌現",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-10.md",
-      "relative": "2026-07-10.md",
-      "date": "2026-07-10",
-      "kind": "daily",
-      "href": "/daily/20260710/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-10.html"
       ]
     }
   ],
