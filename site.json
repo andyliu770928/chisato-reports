@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T04:10:29.527460",
+  "generatedAt": "2026-12-03T07:13:54.462730",
   "industryCount": 148,
-  "dailyCount": 169,
+  "dailyCount": 170,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.03",
+      "summary": "AI仍是資金主軸，但行情已由全面反彈轉向供應鏈個別驗證。 近期臺股在美股科技股續強、AI 題材發酵及國際利空降溫帶動下曾創指數新高，後續須觀察台積電月營收、先進封裝產能與AI伺...",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-03.md",
+      "relative": "2026-12-03.md",
+      "date": "2026-12-03",
+      "kind": "daily",
+      "href": "/daily/20261203/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-03.html"
+      ]
+    },
     {
       "title": "2026.12.02",
       "summary": "AI 供應鏈仍是資金主線，但美股科技股多空訊號並存。 新聞主軸認為外資並未全面撤出台灣，半導體、伺服器、電源與散熱族群持續獲得關注；操作上仍應搭配台股開盤量價確認，避免只追题材...",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260714/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-14.html"
-      ]
-    },
-    {
-      "title": "2026.07.13",
-      "summary": "AI 伺服器供應鏈從雲端走向終端應用，自駕車、人形機器人、智慧工廠、安防監控及 AI 眼鏡等終端載具加速採用光學鏡頭與影像辨識技術，帶動光學族群重新受到市場青睞",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-13.md",
-      "relative": "2026-07-13.md",
-      "date": "2026-07-13",
-      "kind": "daily",
-      "href": "/daily/20260713/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-13.html"
       ]
     }
   ],
