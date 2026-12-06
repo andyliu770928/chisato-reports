@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T04:26:25.766307",
+  "generatedAt": "2026-12-07T07:03:01.430820",
   "industryCount": 151,
-  "dailyCount": 171,
+  "dailyCount": 172,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.07",
+      "summary": "本週核心是美國雲端巨頭財報：Alphabet、微軟及後續亞馬遜的資本支出、資料中心訂單週期與AI投資回報，才是台灣AI供應鏈能否續強的主要驗證，EPS本身反而不是唯一焦點",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-07.md",
+      "relative": "2026-12-07.md",
+      "date": "2026-12-07",
+      "kind": "daily",
+      "href": "/daily/20261207/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-07.html"
+      ]
+    },
     {
       "title": "2026.12.04",
       "summary": "美國半導體與 AI 買盤回歸，有利 12/4 臺股早盤情緒，但大盤已進入漲多後震盪階段；0050 與台積電的 12/3 最新可得報價分別為 99.2 元與 2,315 元，今日...",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260716/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-16.html"
-      ]
-    },
-    {
-      "title": "2026.07.15",
-      "summary": "AI供應鏈資金輪動加速：繼先前AI伺服器族群大漲後，市場資金開始從核心龍頭（如台積電、先進封裝）向周邊供應鏈擴散，包括被動元件、PCB/載板、光學鏡頭等「隱形冠軍」接棒，成為本...",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-15.md",
-      "relative": "2026-07-15.md",
-      "date": "2026-07-15",
-      "kind": "daily",
-      "href": "/daily/20260715/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-15.html"
       ]
     }
   ],
