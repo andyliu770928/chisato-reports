@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T04:12:34.468596",
+  "generatedAt": "2026-12-08T07:02:42.440384",
   "industryCount": 153,
-  "dailyCount": 172,
+  "dailyCount": 173,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.08",
+      "summary": "AI長線需求尚未反轉：SEMICON Taiwan 2026顯示，前沿AI模型訓練算力仍以每年4至5倍速度成長，先進製程、CoWoS封裝、AI伺服器及高速傳輸供應鏈仍是主要成長...",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-08.md",
+      "relative": "2026-12-08.md",
+      "date": "2026-12-08",
+      "kind": "daily",
+      "href": "/daily/20261208/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-08.html"
+      ]
+    },
     {
       "title": "2026.12.07",
       "summary": "本週核心是美國雲端巨頭財報：Alphabet、微軟及後續亞馬遜的資本支出、資料中心訂單週期與AI投資回報，才是台灣AI供應鏈能否續強的主要驗證，EPS本身反而不是唯一焦點",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260717/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-17.html"
-      ]
-    },
-    {
-      "title": "2026.07.16",
-      "summary": "AI伺服器供應鏈持續吸引資金進駐，台積電、鴻海、緯穎、世芯-KY、創意等指標股若能持續放量走強，代表需求與訂單獲得市場確認，資金有望從核心龍頭向供應鏈全面擴散",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-16.md",
-      "relative": "2026-07-16.md",
-      "date": "2026-07-16",
-      "kind": "daily",
-      "href": "/daily/20260716/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-16.html"
       ]
     }
   ],
