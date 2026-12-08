@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T04:17:28.110349",
+  "generatedAt": "2026-12-09T07:02:17.168473",
   "industryCount": 154,
-  "dailyCount": 173,
+  "dailyCount": 174,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.09",
+      "summary": "海外 AI 與半導體情緒回溫：12/8 美股收盤消息顯示費半與台積電 ADR 同步走強，今早臺股可望由台積電領漲；台積電 12/8 收 2,130 元，開盤急拉不宜追價",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-09.md",
+      "relative": "2026-12-09.md",
+      "date": "2026-12-09",
+      "kind": "daily",
+      "href": "/daily/20261209/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-09.html"
+      ]
+    },
     {
       "title": "2026.12.08",
       "summary": "AI長線需求尚未反轉：SEMICON Taiwan 2026顯示，前沿AI模型訓練算力仍以每年4至5倍速度成長，先進製程、CoWoS封裝、AI伺服器及高速傳輸供應鏈仍是主要成長...",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260720/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-20.html"
-      ]
-    },
-    {
-      "title": "2026.07.17",
-      "summary": "輝達財報告捷化解AI泡沫疑慮，美股週三全數反彈，標普中止連四跌，激勵科技供應鏈士氣，台廠AI供應鏈後市持續獲得法人青睞",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-17.md",
-      "relative": "2026-07-17.md",
-      "date": "2026-07-17",
-      "kind": "daily",
-      "href": "/daily/20260717/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-17.html"
       ]
     }
   ],
