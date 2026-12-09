@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T04:11:05.363900",
+  "generatedAt": "2026-12-10T07:02:05.472028",
   "industryCount": 155,
-  "dailyCount": 174,
+  "dailyCount": 175,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.10",
+      "summary": "最新美股收盤呈現 AI 風險偏好回歸，費半上漲 3.6%、台積電 ADR 上漲 2.95%，對今日台積電、鴻海、廣達等電子權值股開盤形成正向支撐",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-10.md",
+      "relative": "2026-12-10.md",
+      "date": "2026-12-10",
+      "kind": "daily",
+      "href": "/daily/20261210/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-10.html"
+      ]
+    },
     {
       "title": "2026.12.09",
       "summary": "海外 AI 與半導體情緒回溫：12/8 美股收盤消息顯示費半與台積電 ADR 同步走強，今早臺股可望由台積電領漲；台積電 12/8 收 2,130 元，開盤急拉不宜追價",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260721/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-21.html"
-      ]
-    },
-    {
-      "title": "2026.07.20",
-      "summary": "AI伺服器供應鏈全面補漲格局成形：三大法人同步砸近60億元大買「電子五哥」，顯示資金已從核心龍頭（台積電、輝達供應鏈）向外擴散至組裝、電源、散熱等次族群，為本週最強主軸",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-20.md",
-      "relative": "2026-07-20.md",
-      "date": "2026-07-20",
-      "kind": "daily",
-      "href": "/daily/20260720/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-20.html"
       ]
     }
   ],
