@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T04:11:50.084308",
+  "generatedAt": "2026-12-11T07:03:01.487291",
   "industryCount": 156,
-  "dailyCount": 175,
+  "dailyCount": 176,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.11",
+      "summary": "> 報價口徑：下列臺股價格均為 2026-12-10 收盤價；本報告於 2026-12-11 盤前形成，今日臺股尚未開盤",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-11.md",
+      "relative": "2026-12-11.md",
+      "date": "2026-12-11",
+      "kind": "daily",
+      "href": "/daily/20261211/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-11.html"
+      ]
+    },
     {
       "title": "2026.12.10",
       "summary": "最新美股收盤呈現 AI 風險偏好回歸，費半上漲 3.6%、台積電 ADR 上漲 2.95%，對今日台積電、鴻海、廣達等電子權值股開盤形成正向支撐",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260722/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-22.html"
-      ]
-    },
-    {
-      "title": "2026.07.21",
-      "summary": "實體AI浪潮來襲：AI從「會思考」走向「會感知」，感測技術成為下一階段關鍵，ASML與台積電攜手搶攻實體AI商機，相關半導體供應鏈迎來新動能",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-21.md",
-      "relative": "2026-07-21.md",
-      "date": "2026-07-21",
-      "kind": "daily",
-      "href": "/daily/20260721/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-21.html"
       ]
     }
   ],
