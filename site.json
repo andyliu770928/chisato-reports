@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T04:18:03.960483",
+  "generatedAt": "2026-12-14T07:03:50.449837",
   "industryCount": 159,
-  "dailyCount": 176,
+  "dailyCount": 177,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.14",
+      "summary": "台股今日尚未收盤，盤前報價一律採 2026-12-11 最新可得收盤價；上週五重挫後，今日先觀察跌深承接、外資賣壓是否收斂，以及權值股能否同步止穩，而非直接猜測低點",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-14.md",
+      "relative": "2026-12-14.md",
+      "date": "2026-12-14",
+      "kind": "daily",
+      "href": "/daily/20261214/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-14.html"
+      ]
+    },
     {
       "title": "2026.12.11",
       "summary": "> 報價口徑：下列臺股價格均為 2026-12-10 收盤價；本報告於 2026-12-11 盤前形成，今日臺股尚未開盤",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260723/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-23.html"
-      ]
-    },
-    {
-      "title": "2026.07.22",
-      "summary": "AI伺服器供應鏈全面啟動：聯強(2347)受惠雲端與地端AI應用落地，商用加值與半導體兩大部門拉貨動能強勁，法人看好下半年營運前景，半導體通路與先進封裝供應鏈成為資金避風港",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-22.md",
-      "relative": "2026-07-22.md",
-      "date": "2026-07-22",
-      "kind": "daily",
-      "href": "/daily/20260722/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-22.html"
       ]
     }
   ],
