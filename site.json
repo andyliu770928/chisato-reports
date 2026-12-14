@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T04:08:56.547405",
+  "generatedAt": "2026-12-15T07:03:59.868414",
   "industryCount": 160,
-  "dailyCount": 177,
+  "dailyCount": 178,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.15",
+      "summary": "AI仍是資金主軸，但盤面已由全面上攻轉為分化。 外資並未全面撤出AI供應鏈，半導體、伺服器及散熱仍是主要方向；惟近期法人資金轉向中小型題材，上市權值與櫃買走勢分化（工商時報）",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-15.md",
+      "relative": "2026-12-15.md",
+      "date": "2026-12-15",
+      "kind": "daily",
+      "href": "/daily/20261215/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-15.html"
+      ]
+    },
     {
       "title": "2026.12.14",
       "summary": "台股今日尚未收盤，盤前報價一律採 2026-12-11 最新可得收盤價；上週五重挫後，今日先觀察跌深承接、外資賣壓是否收斂，以及權值股能否同步止穩，而非直接猜測低點",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260724/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-24.html"
-      ]
-    },
-    {
-      "title": "2026.07.23",
-      "summary": "AI伺服器供應鏈持續擔當多頭主攻手：世芯-KY、奇鋐、雙鴻等概念股價量齊揚，先進封裝CoWoS需求年複合成長率達70-80%，台積電(2330)先進封裝廠停工事件短線干擾已消化...",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-23.md",
-      "relative": "2026-07-23.md",
-      "date": "2026-07-23",
-      "kind": "daily",
-      "href": "/daily/20260723/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-23.html"
       ]
     }
   ],
