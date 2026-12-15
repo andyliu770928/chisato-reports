@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T07:03:59.868414",
+  "generatedAt": "2026-12-16T07:04:31.552347",
   "industryCount": 160,
-  "dailyCount": 178,
+  "dailyCount": 179,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.16",
+      "summary": "近三日新聞顯示，臺股資金主軸仍是 AI 供應鏈；只要全球 AI 資本支出未明顯反轉，先進製程、CoWoS、ABF 載板、伺服器與電源散熱仍具結構性成長，但短線評價波動可能放大",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-16.md",
+      "relative": "2026-12-16.md",
+      "date": "2026-12-16",
+      "kind": "daily",
+      "href": "/daily/20261216/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-16.html"
+      ]
+    },
     {
       "title": "2026.12.15",
       "summary": "AI仍是資金主軸，但盤面已由全面上攻轉為分化。 外資並未全面撤出AI供應鏈，半導體、伺服器及散熱仍是主要方向；惟近期法人資金轉向中小型題材，上市權值與櫃買走勢分化（工商時報）",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260727/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-27.html"
-      ]
-    },
-    {
-      "title": "2026.07.24",
-      "summary": "輝達財報報喜，美股科技股全線反攻：輝達（NVIDIA）於本週三（7/20）公布的財報優於預期，費城半導體指數單日大漲 4.49%，帶動那斯達克上漲 1.55%，道瓊工業指數也跟...",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-24.md",
-      "relative": "2026-07-24.md",
-      "date": "2026-07-24",
-      "kind": "daily",
-      "href": "/daily/20260724/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-24.html"
       ]
     }
   ],
