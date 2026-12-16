@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T04:13:47.818437",
+  "generatedAt": "2026-12-17T07:02:41.997886",
   "industryCount": 161,
-  "dailyCount": 179,
+  "dailyCount": 180,
   "deepCount": 4,
   "industry": [
     {
@@ -1206,6 +1206,19 @@
     }
   ],
   "daily": [
+    {
+      "title": "2026.12.17",
+      "summary": "AI 硬體仍是臺股主軸，但行情焦點已由單純追逐算力題材，轉向 CoWoS 擴量、ABF 載板、伺服器組裝及電力散熱等供應鏈的實際接單與獲利兌現",
+      "rating": "",
+      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-12-17.md",
+      "relative": "2026-12-17.md",
+      "date": "2026-12-17",
+      "kind": "daily",
+      "href": "/daily/20261217/report.html",
+      "legacy_hrefs": [
+        "/daily/2026-12-17.html"
+      ]
+    },
     {
       "title": "2026.12.16",
       "summary": "近三日新聞顯示，臺股資金主軸仍是 AI 供應鏈；只要全球 AI 資本支出未明顯反轉，先進製程、CoWoS、ABF 載板、伺服器與電源散熱仍具結構性成長，但短線評價波動可能放大",
@@ -2491,19 +2504,6 @@
       "href": "/daily/20260728/report.html",
       "legacy_hrefs": [
         "/daily/2026-07-28.html"
-      ]
-    },
-    {
-      "title": "2026.07.27",
-      "summary": "> ⚠️ 說明：由於今日無相關新聞素材，且本系統無法取得 2026-07-27 之後的真實市場數據，無法填寫本區塊",
-      "rating": "",
-      "source": "/Users/aliu/MEGA/openclaw/reports/daily/2026-07-27.md",
-      "relative": "2026-07-27.md",
-      "date": "2026-07-27",
-      "kind": "daily",
-      "href": "/daily/20260727/report.html",
-      "legacy_hrefs": [
-        "/daily/2026-07-27.html"
       ]
     }
   ],
